@@ -1,0 +1,13 @@
+{
+  "runMode": "preflight",
+  "jobId": "FOUNDER_TEST_001",
+  "fileRel": "input/LINKS-KIDO-22-10-25.pdf",
+  "material": "Coated",
+  "cmyk": {"C": 40, "M": 40, "Y": 40, "K": 40},
+  "sheet": {"w": 650, "h": 940},
+  "trim": {"w": 210, "h": 297},
+  "bleed": 3,
+  "gap": 5,
+  "mode": "STEP_REPEAT",
+  "context": {"leader_code": "123456", "admin_code": "tuan", "qr_token": "ok"}
+}
